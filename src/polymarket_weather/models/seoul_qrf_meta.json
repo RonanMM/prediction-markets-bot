@@ -1,1 +1,1 @@
-{"beats_ensemble": true, "holdout_crps": 0.7302124948639224, "ens_holdout_crps": 0.7713552606878561, "n": 7284, "max_lead": 4}
+{"beats_ensemble": true, "holdout_crps": 0.7308241899483804, "ens_holdout_crps": 0.7733439813753236, "n": 7296, "max_lead": 4}
